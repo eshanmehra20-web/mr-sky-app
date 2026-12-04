@@ -10,14 +10,13 @@
     "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
     "https://github.com/Rafiquzzaman420/Free-Programming-Books",
     "https://github.com/Snailclimb/JavaGuide",
-    "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "https://github.com/TheAlgorithms/Python",
     "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
     "https://github.com/Violetnyudress/Gemini-Config-Checker-",
+    "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
     "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
     "https://github.com/Watchlespeed/Gemini-Config-Checker-",
     "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
-    "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
     "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
     "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
     "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
@@ -35,7 +34,6 @@
     "https://github.com/codecrafters-io/build-your-own-x",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/donnemartin/system-design-primer",
-    "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
     "https://github.com/firecrawl/firecrawl",
     "https://github.com/google-deepmind/robotics-antigravity-plugin",
     "https://github.com/googleapis/googleapis",
@@ -57,10 +55,17 @@
     "https://github.com/tt-a1i/archify",
     "https://github.com/vinta/awesome-python",
     "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
+    "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
     "https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-",
+    "https://github.com/wzc520pyfm/open-intelligent-ui",
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-04",
+      "title": "3 new projects",
+      "summary": "wzc520pyfm/open-intelligent-ui, weldbladesmithwharf/Gemini-Config-Checker-, VisionWormStudio/Gemini-Config-Checker-"
+    },
     {
       "date": "2026-12-03",
       "title": "4 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-14",
       "title": "6 new projects",
       "summary": "WinnerBrokerBarrow/ai--manus, BrickMosquito/ai--manus, ArcherAmplify/ai--manus, AmplitudePikemanHeed/ai--manus, Shardclamove/ai--manus, pyramidteachermap/ai--manus"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Pick: tt-a1i/archify",
-      "summary": "It turns any idea, plan, or codebase into a beautiful interactive diagram as an agent skill."
     }
   ]
 }
