@@ -13,10 +13,8 @@
     "https://github.com/TheAlgorithms/Python",
     "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
     "https://github.com/Violetnyudress/Gemini-Config-Checker-",
-    "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
     "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
     "https://github.com/Watchlespeed/Gemini-Config-Checker-",
-    "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
     "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
     "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
     "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
@@ -35,6 +33,7 @@
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/donnemartin/system-design-primer",
     "https://github.com/firecrawl/firecrawl",
+    "https://github.com/genalyu/office-cursor",
     "https://github.com/google-deepmind/robotics-antigravity-plugin",
     "https://github.com/googleapis/googleapis",
     "https://github.com/justjavac/free-programming-books-zh_CN",
@@ -44,6 +43,7 @@
     "https://github.com/nilbuild/developer-roadmap",
     "https://github.com/opensetlabs/openset-llm",
     "https://github.com/ossu/computer-science",
+    "https://github.com/phil-haderer/pxc",
     "https://github.com/public-api-lists/public-api-lists",
     "https://github.com/public-apis/public-apis",
     "https://github.com/s4kibs4mi/java-developer-roadmap",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-05",
+      "title": "2 new projects",
+      "summary": "genalyu/office-cursor, phil-haderer/pxc"
+    },
     {
       "date": "2026-12-04",
       "title": "3 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-15",
       "title": "17 new projects",
       "summary": "Topkiflare74/ai--manus2.0, trackboatwrightplan/GitHub-Copilot-app, TrapAccountant/GitHub-Copilot-app, topapothecarycanal/ai--manus2.0, trackersnailgrip/GitHub-Copilot-app, toppatronweave/GitHub-Copilot-app, TradesmanRecord/GitHub-Copilot-app, toppatronweave/ai--manus2.0"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "6 new projects",
-      "summary": "WinnerBrokerBarrow/ai--manus, BrickMosquito/ai--manus, ArcherAmplify/ai--manus, AmplitudePikemanHeed/ai--manus, Shardclamove/ai--manus, pyramidteachermap/ai--manus"
     }
   ]
 }
