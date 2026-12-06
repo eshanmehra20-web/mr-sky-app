@@ -36,6 +36,7 @@
     "https://github.com/genalyu/office-cursor",
     "https://github.com/google-deepmind/robotics-antigravity-plugin",
     "https://github.com/googleapis/googleapis",
+    "https://github.com/haziqahmedqasmi/PeakCut",
     "https://github.com/justjavac/free-programming-books-zh_CN",
     "https://github.com/jwasham/coding-interview-university",
     "https://github.com/marcelscruz/public-apis",
@@ -50,7 +51,6 @@
     "https://github.com/sindresorhus/awesome",
     "https://github.com/skydoves/android-developer-roadmap",
     "https://github.com/stochasticai/xTuring",
-    "https://github.com/thesysdev/opendashboards",
     "https://github.com/trekhleb/javascript-algorithms",
     "https://github.com/tt-a1i/archify",
     "https://github.com/vinta/awesome-python",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-06",
+      "title": "1 new projects",
+      "summary": "haziqahmedqasmi/PeakCut"
+    },
     {
       "date": "2026-12-05",
       "title": "2 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-16",
       "title": "17 new projects",
       "summary": "vercel-labs/ui, weldbladesmithwharf/Gemini-Config-Checker-, WireProvostPucker/Gemini-Config-Checker-, YellowLaborerMarket/Gemini-Config-Checker-, WingDataVacuum/Gemini-Config-Checker-, TypeTyrantScheme/Gemini-Config-Checker-, weightcashiercupola/Gemini-Config-Checker-, Violetnyudress/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "17 new projects",
-      "summary": "Topkiflare74/ai--manus2.0, trackboatwrightplan/GitHub-Copilot-app, TrapAccountant/GitHub-Copilot-app, topapothecarycanal/ai--manus2.0, trackersnailgrip/GitHub-Copilot-app, toppatronweave/GitHub-Copilot-app, TradesmanRecord/GitHub-Copilot-app, toppatronweave/ai--manus2.0"
     }
   ]
 }
