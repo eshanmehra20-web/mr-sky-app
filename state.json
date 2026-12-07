@@ -13,11 +13,12 @@
     "https://github.com/TheAlgorithms/Python",
     "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
     "https://github.com/Violetnyudress/Gemini-Config-Checker-",
+    "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
     "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
     "https://github.com/Watchlespeed/Gemini-Config-Checker-",
+    "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
     "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
     "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
-    "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
     "https://github.com/XiaomingX/build-your-own-xxx",
     "https://github.com/XinaTian/MROffice",
     "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
@@ -27,7 +28,6 @@
     "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "https://github.com/beiwocaishijia/gezhi-sheets",
     "https://github.com/binhnguyennus/awesome-scalability",
-    "https://github.com/blanka-alt/-ai-thesis-writing-platform",
     "https://github.com/bregman-arie/devops-exercises",
     "https://github.com/codecrafters-io/build-your-own-x",
     "https://github.com/deepseek-ai/deepseek-harness",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-07",
+      "title": "2 new projects",
+      "summary": "WestLocksmithSpout/Gemini-Config-Checker-, VisionWormStudio/Gemini-Config-Checker-"
+    },
     {
       "date": "2026-12-06",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-17",
       "title": "2 new projects",
       "summary": "TIGER-AI-Lab/WebsiteBench, StashDock/StashDock"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "17 new projects",
-      "summary": "vercel-labs/ui, weldbladesmithwharf/Gemini-Config-Checker-, WireProvostPucker/Gemini-Config-Checker-, YellowLaborerMarket/Gemini-Config-Checker-, WingDataVacuum/Gemini-Config-Checker-, TypeTyrantScheme/Gemini-Config-Checker-, weightcashiercupola/Gemini-Config-Checker-, Violetnyudress/Gemini-Config-Checker-"
     }
   ]
 }
