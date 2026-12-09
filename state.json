@@ -2,6 +2,7 @@
   "urls": [
     "https://github.com/CyC2018/CS-Notes",
     "https://github.com/DietrichGebert/ponytail",
+    "https://github.com/DominikScholz/walzer",
     "https://github.com/EbookFoundation/free-programming-books",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
@@ -21,13 +22,13 @@
     "https://github.com/aporiafox/AI-Xue",
     "https://github.com/avelino/awesome-go",
     "https://github.com/awesome-selfhosted/awesome-selfhosted",
-    "https://github.com/beiwocaishijia/gezhi-sheets",
     "https://github.com/binhnguyennus/awesome-scalability",
     "https://github.com/bregman-arie/devops-exercises",
     "https://github.com/codecrafters-io/build-your-own-x",
     "https://github.com/d3xvn/pawn",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/donnemartin/system-design-primer",
+    "https://github.com/erkamyaman/sleepytoken",
     "https://github.com/firecrawl/firecrawl",
     "https://github.com/genalyu/office-cursor",
     "https://github.com/google-deepmind/robotics-antigravity-plugin",
@@ -35,7 +36,6 @@
     "https://github.com/haziqahmedqasmi/PeakCut",
     "https://github.com/justjavac/free-programming-books-zh_CN",
     "https://github.com/jwasham/coding-interview-university",
-    "https://github.com/lhz56/bento",
     "https://github.com/marcelscruz/public-apis",
     "https://github.com/mrnote-ai/MRNote",
     "https://github.com/n0shake/Public-APIs",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-09",
+      "title": "2 new projects",
+      "summary": "DominikScholz/walzer, erkamyaman/sleepytoken"
+    },
     {
       "date": "2026-12-08",
       "title": "9 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-19",
       "title": "2 new projects",
       "summary": "interfere-inc/landmines, amitshekhariitbhu/forward-deployed-engineer-roadmap"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "3 new projects",
-      "summary": "RabbittuX/purrge, WharfBoulderColander/Gemini-Config-Checker-, TrooperFilter/Gemini-Config-Checker-"
     }
   ]
 }

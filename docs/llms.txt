@@ -1,6 +1,7 @@
 # Omni-Hub
 
-> MRNote is an open-source AI workspace combining documents, spreadsheets, presentations, and PDFs with real Office file editing. It evolved from MR Office (5k+ stars) into a collaborative notebook, canvas, and database platform.
+> Taocrypt/MicMask provides a lightweight, open‑source Android tool for real‑time AI voice transformation.
+It works locally without root or VM, delivering low‑latency changes.
 
 ## Resources
 
@@ -8,19 +9,19 @@
 - [XinaTian/MROffice](https://github.com/XinaTian/MROffice): MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets,
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm): Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
 - [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut): AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the fu
-- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）
-- [beiwocaishijia/gezhi-sheets](https://github.com/beiwocaishijia/gezhi-sheets): 格知 AI · Gezhi Sheets｜让表格听懂你的话。支持 GLM、Kimi、豆包、DeepSeek、Qwen 的本地 AI 表格助手。
+- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote): There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real 
+- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun
 - [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender): Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. 
-- [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin): GDM Robotics Skills for agentic robotics workflows across simulation and real robots.
+- [DominikScholz/walzer](https://github.com/DominikScholz/walzer): The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A
 - [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui): Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
+- [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin): GDM Robotics Skills for agentic robotics workflows across simulation and real robots.
 - [genalyu/office-cursor](https://github.com/genalyu/office-cursor): Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.
-- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote): Next-gen AI workspace with real Word, Excel, PowerPoint, PDF editing.
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+- [Taocrypt/MicMask](https://github.com/Taocrypt/MicMask): Real-time on-device Android AI voice changer, no root needed, low latency
 - [d3xvn/pawn](https://github.com/d3xvn/pawn): A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark
 - [piomin/ai-software-factory](https://github.com/piomin/ai-software-factory): AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM
-- [Taocrypt/MicMask](https://github.com/Taocrypt/MicMask): 安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 \| Real-time on-device AI voice changer for Android
 - [sao-coding/locus](https://github.com/sao-coding/locus): A fast, smooth database client for Windows. Built with Rust and GPUI.
 - [phil-haderer/pxc](https://github.com/phil-haderer/pxc): Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as 
-- [lhz56/bento](https://github.com/lhz56/bento): Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copi
 - [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol): The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.
 - [YellowLaborerMarket/Gemini-Config-Checker-](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-): Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Lin
 - [weightcashiercupola/Gemini-Config-Checker-](https://github.com/weightcashiercupola/Gemini-Config-Checker-): Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Lin
