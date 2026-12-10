@@ -13,9 +13,9 @@
     "https://github.com/Snailclimb/JavaGuide",
     "https://github.com/Taocrypt/MicMask",
     "https://github.com/TheAlgorithms/Python",
+    "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
     "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
     "https://github.com/XiaomingX/build-your-own-xxx",
-    "https://github.com/XinaTian/MROffice",
     "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
     "https://github.com/affaan-m/ECC",
     "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-10",
+      "title": "1 new projects",
+      "summary": "TypeTyrantScheme/Gemini-Config-Checker-"
+    },
     {
       "date": "2026-12-09",
       "title": "2 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-20",
       "title": "1 new projects",
       "summary": "VisionWormStudio/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "2 new projects",
-      "summary": "interfere-inc/landmines, amitshekhariitbhu/forward-deployed-engineer-roadmap"
     }
   ]
 }
