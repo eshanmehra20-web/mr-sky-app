@@ -1,6 +1,8 @@
 {
   "urls": [
+    "https://github.com/7wdn/7paws",
     "https://github.com/CyC2018/CS-Notes",
+    "https://github.com/DicSeek/gemlatch",
     "https://github.com/DietrichGebert/ponytail",
     "https://github.com/DominikScholz/walzer",
     "https://github.com/EbookFoundation/free-programming-books",
@@ -13,8 +15,6 @@
     "https://github.com/Snailclimb/JavaGuide",
     "https://github.com/Taocrypt/MicMask",
     "https://github.com/TheAlgorithms/Python",
-    "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-    "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
     "https://github.com/XiaomingX/build-your-own-xxx",
     "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
     "https://github.com/affaan-m/ECC",
@@ -53,14 +53,19 @@
     "https://github.com/sindresorhus/awesome",
     "https://github.com/skydoves/android-developer-roadmap",
     "https://github.com/stochasticai/xTuring",
+    "https://github.com/sunsky007007-tech/sky-memo",
     "https://github.com/trekhleb/javascript-algorithms",
     "https://github.com/tt-a1i/archify",
     "https://github.com/vinta/awesome-python",
-    "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
     "https://github.com/wzc520pyfm/open-intelligent-ui",
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-11",
+      "title": "3 new projects",
+      "summary": "DicSeek/gemlatch, sunsky007007-tech/sky-memo, 7wdn/7paws"
+    },
     {
       "date": "2026-12-10",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-21",
       "title": "2 new projects",
       "summary": "beiwocaishijia/gezhi-sheets, TrooperFilter/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "1 new projects",
-      "summary": "VisionWormStudio/Gemini-Config-Checker-"
     }
   ]
 }

@@ -1,6 +1,7 @@
 # Omni-Hub
 
-> d3xvn/pawn is a lightweight chess AI transformer that runs locally on CPUs. It plays moves without search and scores 74.6% on benchmarks.
+> piomin/ai-software-factory is an AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM.
+The stack includes Kubernetes, OpenShift, Tekton, and vLLM.
 
 ## Resources
 
@@ -8,23 +9,23 @@
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm): Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
 - [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut): AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the fu
 - [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote): There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun
 - [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender): Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. 
-- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [DominikScholz/walzer](https://github.com/DominikScholz/walzer): The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A
 - [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui): Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
-- [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin): GDM Robotics Skills for agentic robotics workflows across simulation and real robots.
 - [Taocrypt/MicMask](https://github.com/Taocrypt/MicMask): 安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 \| Real-time on-device AI voice changer for Android
+- [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin): GDM Robotics Skills for agentic robotics workflows across simulation and real robots.
 - [genalyu/office-cursor](https://github.com/genalyu/office-cursor): Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.
-- [d3xvn/pawn](https://github.com/d3xvn/pawn): A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark.
-- [piomin/ai-software-factory](https://github.com/piomin/ai-software-factory): AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM
+- [d3xvn/pawn](https://github.com/d3xvn/pawn): A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark
+- [piomin/ai-software-factory](https://github.com/piomin/ai-software-factory): AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM.
 - [sao-coding/locus](https://github.com/sao-coding/locus): A fast, smooth database client for Windows. Built with Rust and GPUI.
 - [phil-haderer/pxc](https://github.com/phil-haderer/pxc): Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as 
+- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch): Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP
 - [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol): The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.
+- [sunsky007007-tech/sky-memo](https://github.com/sunsky007007-tech/sky-memo): SKY — pocket voice note for ESP32-S3 e-paper
+- [7wdn/7paws](https://github.com/7wdn/7paws): Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。
 - [YellowLaborerMarket/Gemini-Config-Checker-](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-): Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Lin
-- [weightcashiercupola/Gemini-Config-Checker-](https://github.com/weightcashiercupola/Gemini-Config-Checker-): Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Lin
-- [WingDataVacuum/Gemini-Config-Checker-](https://github.com/WingDataVacuum/Gemini-Config-Checker-): Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Lin
-- [TypeTyrantScheme/Gemini-Config-Checker-](https://github.com/TypeTyrantScheme/Gemini-Config-Checker-): Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Lin
 ### 🔌 Free APIs
 - [public-apis/public-apis](https://github.com/public-apis/public-apis): A collective list of free APIs
 - [n0shake/Public-APIs](https://github.com/n0shake/Public-APIs): 📚 A public list of APIs from round the web.
