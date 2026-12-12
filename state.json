@@ -16,7 +16,6 @@
     "https://github.com/Taocrypt/MicMask",
     "https://github.com/TheAlgorithms/Python",
     "https://github.com/XiaomingX/build-your-own-xxx",
-    "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
     "https://github.com/affaan-m/ECC",
     "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning",
     "https://github.com/aporiafox/AI-Xue",
@@ -50,6 +49,7 @@
     "https://github.com/public-apis/public-apis",
     "https://github.com/s4kibs4mi/java-developer-roadmap",
     "https://github.com/sao-coding/locus",
+    "https://github.com/sherwinvishesh/Intelligent-Model-Router",
     "https://github.com/sindresorhus/awesome",
     "https://github.com/skydoves/android-developer-roadmap",
     "https://github.com/stochasticai/xTuring",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-12",
+      "title": "1 new projects",
+      "summary": "sherwinvishesh/Intelligent-Model-Router"
+    },
     {
       "date": "2026-12-11",
       "title": "3 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-22",
       "title": "1 new projects",
       "summary": "XinaTian/MROffice"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "2 new projects",
-      "summary": "beiwocaishijia/gezhi-sheets, TrooperFilter/Gemini-Config-Checker-"
     }
   ]
 }
