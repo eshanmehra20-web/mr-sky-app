@@ -21,6 +21,7 @@
     "https://github.com/aporiafox/AI-Xue",
     "https://github.com/avelino/awesome-go",
     "https://github.com/awesome-selfhosted/awesome-selfhosted",
+    "https://github.com/banbanzhige/zeqi",
     "https://github.com/binhnguyennus/awesome-scalability",
     "https://github.com/bregman-arie/devops-exercises",
     "https://github.com/codecrafters-io/build-your-own-x",
@@ -40,7 +41,6 @@
     "https://github.com/n0shake/Public-APIs",
     "https://github.com/nilbuild/developer-roadmap",
     "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "https://github.com/opensetlabs/openset-llm",
     "https://github.com/ossu/computer-science",
     "https://github.com/phil-haderer/pxc",
     "https://github.com/pihedy/laravel-cobol",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-13",
+      "title": "1 new projects",
+      "summary": "banbanzhige/zeqi"
+    },
     {
       "date": "2026-12-12",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-23",
       "title": "2 new projects",
       "summary": "Rafiquzzaman420/Free-Programming-Books, WindGatorRise37/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "1 new projects",
-      "summary": "XinaTian/MROffice"
     }
   ]
 }

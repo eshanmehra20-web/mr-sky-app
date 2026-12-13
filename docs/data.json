@@ -1,47 +1,40 @@
 {
-  "updated": "2026-12-12T18:03:57Z",
+  "updated": "2026-12-13T17:32:13Z",
   "categories": {
     "📈 Rising this month": [
-      {
-        "name": "opensetlabs/openset-llm",
-        "url": "https://github.com/opensetlabs/openset-llm",
-        "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-        "stars": 2952,
-        "pushed": "2026-12-09"
-      },
       {
         "name": "mrnote-ai/MRNote",
         "url": "https://github.com/mrnote-ai/MRNote",
         "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-        "stars": 2420,
-        "pushed": "2026-12-09"
+        "stars": 2727,
+        "pushed": "2026-12-12"
       },
       {
         "name": "haziqahmedqasmi/PeakCut",
         "url": "https://github.com/haziqahmedqasmi/PeakCut",
         "desc": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
-        "stars": 2309,
+        "stars": 2318,
         "pushed": "2026-12-06"
       },
       {
         "name": "erkamyaman/sleepytoken",
         "url": "https://github.com/erkamyaman/sleepytoken",
         "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "stars": 1043,
+        "stars": 1183,
         "pushed": "2026-12-12"
       },
       {
         "name": "aporiafox/AI-Xue",
         "url": "https://github.com/aporiafox/AI-Xue",
         "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-        "stars": 865,
+        "stars": 904,
         "pushed": "2026-12-10"
       },
       {
         "name": "DominikScholz/walzer",
         "url": "https://github.com/DominikScholz/walzer",
         "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-        "stars": 746,
+        "stars": 778,
         "pushed": "2026-12-11"
       },
       {
@@ -55,90 +48,97 @@
         "name": "Taocrypt/MicMask",
         "url": "https://github.com/Taocrypt/MicMask",
         "desc": "安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android",
-        "stars": 655,
-        "pushed": "2026-12-12"
+        "stars": 703,
+        "pushed": "2026-12-13"
       },
       {
         "name": "wzc520pyfm/open-intelligent-ui",
         "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
         "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-        "stars": 644,
+        "stars": 655,
         "pushed": "2026-11-30"
+      },
+      {
+        "name": "sherwinvishesh/Intelligent-Model-Router",
+        "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+        "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+        "stars": 632,
+        "pushed": "2026-12-12"
       },
       {
         "name": "google-deepmind/robotics-antigravity-plugin",
         "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
         "desc": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
-        "stars": 562,
+        "stars": 566,
         "pushed": "2026-12-12"
       },
       {
         "name": "genalyu/office-cursor",
         "url": "https://github.com/genalyu/office-cursor",
         "desc": "Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.",
-        "stars": 486,
+        "stars": 489,
         "pushed": "2026-12-02"
-      },
-      {
-        "name": "sherwinvishesh/Intelligent-Model-Router",
-        "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
-        "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
-        "stars": 476,
-        "pushed": "2026-12-12"
       },
       {
         "name": "d3xvn/pawn",
         "url": "https://github.com/d3xvn/pawn",
         "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-        "stars": 369,
+        "stars": 379,
         "pushed": "2026-12-12"
       },
       {
         "name": "DicSeek/gemlatch",
         "url": "https://github.com/DicSeek/gemlatch",
-        "desc": "Turn Gemini Web into a local Coding Agent for Claude Code, Cursor & Antigravity.",
-        "stars": 322,
-        "pushed": "2026-12-12"
-      },
-      {
-        "name": "piomin/ai-software-factory",
-        "url": "https://github.com/piomin/ai-software-factory",
-        "desc": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
-        "stars": 303,
-        "pushed": "2026-12-07"
+        "desc": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
+        "stars": 358,
+        "pushed": "2026-12-13"
       },
       {
         "name": "sao-coding/locus",
         "url": "https://github.com/sao-coding/locus",
         "desc": "A fast, smooth database client for Windows. Built with Rust and GPUI.",
-        "stars": 302,
-        "pushed": "2026-12-11"
+        "stars": 304,
+        "pushed": "2026-12-13"
+      },
+      {
+        "name": "piomin/ai-software-factory",
+        "url": "https://github.com/piomin/ai-software-factory",
+        "desc": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
+        "stars": 304,
+        "pushed": "2026-12-07"
       },
       {
         "name": "phil-haderer/pxc",
         "url": "https://github.com/phil-haderer/pxc",
         "desc": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows, Linux and now also on macOS (beta)",
-        "stars": 291,
+        "stars": 295,
         "pushed": "2026-12-12"
-      },
-      {
-        "name": "pihedy/laravel-cobol",
-        "url": "https://github.com/pihedy/laravel-cobol",
-        "desc": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
-        "stars": 272,
-        "pushed": "2026-12-08"
       },
       {
         "name": "sunsky007007-tech/sky-memo",
         "url": "https://github.com/sunsky007007-tech/sky-memo",
         "desc": "SKY — pocket voice note for ESP32-S3 e-paper",
-        "stars": 265,
+        "stars": 278,
         "pushed": "2026-12-03"
+      },
+      {
+        "name": "pihedy/laravel-cobol",
+        "url": "https://github.com/pihedy/laravel-cobol",
+        "desc": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
+        "stars": 273,
+        "pushed": "2026-12-08"
       },
       {
         "name": "7wdn/7paws",
         "url": "https://github.com/7wdn/7paws",
         "desc": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
+        "stars": 261,
+        "pushed": "2026-12-12"
+      },
+      {
+        "name": "banbanzhige/zeqi",
+        "url": "https://github.com/banbanzhige/zeqi",
+        "desc": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
         "stars": 258,
         "pushed": "2026-12-12"
       }
@@ -148,35 +148,35 @@
         "name": "public-apis/public-apis",
         "url": "https://github.com/public-apis/public-apis",
         "desc": "A collective list of free APIs",
-        "stars": 504491,
+        "stars": 504643,
         "pushed": "2026-12-11"
       },
       {
         "name": "n0shake/Public-APIs",
         "url": "https://github.com/n0shake/Public-APIs",
         "desc": "📚 A public list of APIs from round the web.",
-        "stars": 24185,
+        "stars": 24186,
         "pushed": "2026-05-03"
       },
       {
         "name": "public-api-lists/public-api-lists",
         "url": "https://github.com/public-api-lists/public-api-lists",
         "desc": "A curated list of free public APIs — searchable, community-maintained, with a free JSON API.",
-        "stars": 16576,
+        "stars": 16581,
         "pushed": "2026-09-14"
       },
       {
         "name": "marcelscruz/public-apis",
         "url": "https://github.com/marcelscruz/public-apis",
         "desc": "A collaborative list of public APIs for developers",
-        "stars": 9835,
-        "pushed": "2026-12-12"
+        "stars": 9839,
+        "pushed": "2026-12-13"
       },
       {
         "name": "googleapis/googleapis",
         "url": "https://github.com/googleapis/googleapis",
         "desc": "Public interface definitions of Google APIs.",
-        "stars": 8862,
+        "stars": 8863,
         "pushed": "2026-12-11"
       }
     ],
@@ -185,8 +185,8 @@
         "name": "nilbuild/developer-roadmap",
         "url": "https://github.com/nilbuild/developer-roadmap",
         "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-        "stars": 373745,
-        "pushed": "2026-12-11"
+        "stars": 373790,
+        "pushed": "2026-12-13"
       },
       {
         "name": "MoienTajik/AspNetCore-Developer-Roadmap",
@@ -199,14 +199,14 @@
         "name": "OffcierCia/DeFi-Developer-Road-Map",
         "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
         "desc": "DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and references! ",
-        "stars": 10913,
+        "stars": 10912,
         "pushed": "2026-11-03"
       },
       {
         "name": "skydoves/android-developer-roadmap",
         "url": "https://github.com/skydoves/android-developer-roadmap",
         "desc": " 🗺 The Android Developer Roadmap offers comprehensive learning paths to help you understand Android ecosystems.",
-        "stars": 7806,
+        "stars": 7807,
         "pushed": "2026-05-08"
       },
       {
@@ -222,35 +222,35 @@
         "name": "CyC2018/CS-Notes",
         "url": "https://github.com/CyC2018/CS-Notes",
         "desc": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-        "stars": 186698,
+        "stars": 186692,
         "pushed": "2026-11-27"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "desc": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159865,
+        "stars": 159872,
         "pushed": "2026-12-11"
       },
       {
         "name": "yangshun/tech-interview-handbook",
         "url": "https://github.com/yangshun/tech-interview-handbook",
         "desc": "Curated coding interview preparation materials for busy software engineers",
-        "stars": 143945,
+        "stars": 143956,
         "pushed": "2026-08-07"
       },
       {
         "name": "tt-a1i/archify",
         "url": "https://github.com/tt-a1i/archify",
         "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "stars": 108646,
-        "pushed": "2026-12-12"
+        "stars": 109459,
+        "pushed": "2026-12-13"
       },
       {
         "name": "binhnguyennus/awesome-scalability",
         "url": "https://github.com/binhnguyennus/awesome-scalability",
         "desc": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
-        "stars": 76412,
+        "stars": 76431,
         "pushed": "2026-01-04"
       }
     ],
@@ -259,36 +259,36 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 321708,
+        "stars": 322270,
         "pushed": "2026-12-10"
       },
       {
         "name": "deepseek-ai/deepseek-harness",
         "url": "https://github.com/deepseek-ai/deepseek-harness",
         "desc": "DeepSeek Harness: Everything is a Plugin.",
-        "stars": 293942,
+        "stars": 294399,
         "pushed": "2026-12-12"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": 270987,
-        "pushed": "2026-12-12"
+        "stars": 271513,
+        "pushed": "2026-12-13"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 219709,
-        "pushed": "2026-12-12"
+        "stars": 220001,
+        "pushed": "2026-12-13"
       },
       {
         "name": "DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail",
         "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 210285,
-        "pushed": "2026-12-12"
+        "stars": 211589,
+        "pushed": "2026-12-13"
       }
     ],
     "📚 Free Books": [
@@ -296,14 +296,14 @@
         "name": "EbookFoundation/free-programming-books",
         "url": "https://github.com/EbookFoundation/free-programming-books",
         "desc": ":books: Freely available programming books",
-        "stars": 403690,
-        "pushed": "2026-12-10"
+        "stars": 403735,
+        "pushed": "2026-12-13"
       },
       {
         "name": "justjavac/free-programming-books-zh_CN",
         "url": "https://github.com/justjavac/free-programming-books-zh_CN",
         "desc": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
-        "stars": 119810,
+        "stars": 119820,
         "pushed": "2026-07-29"
       },
       {
@@ -326,7 +326,7 @@
         "name": "codecrafters-io/build-your-own-x",
         "url": "https://github.com/codecrafters-io/build-your-own-x",
         "desc": "Master programming by recreating your favorite technologies from scratch.",
-        "stars": 568898,
+        "stars": 569050,
         "pushed": "2026-11-19"
       },
       {
@@ -340,21 +340,21 @@
         "name": "LuwuDynamics/xgoduck_hardware",
         "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
         "desc": "Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own.",
-        "stars": 2174,
+        "stars": 2183,
         "pushed": "2026-11-30"
       },
       {
         "name": "amitshekhariitbhu/build-your-own-x-machine-learning",
         "url": "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning",
         "desc": "Build your own X - Master machine learning by building everything from scratch. It aims to cover everything from linear regression to deep learning to large language models (LLMs).",
-        "stars": 830,
+        "stars": 831,
         "pushed": "2026-07-04"
       },
       {
         "name": "XiaomingX/build-your-own-xxx",
         "url": "https://github.com/XiaomingX/build-your-own-xxx",
         "desc": "Learn programming by building popular technologies from scratch. This repository guides you through creating systems like web servers, databases, and interpreters, enhancing your coding skills with practical, hands-on projects.",
-        "stars": 376,
+        "stars": 377,
         "pushed": "2026-02-06"
       }
     ],
@@ -363,35 +363,35 @@
         "name": "donnemartin/system-design-primer",
         "url": "https://github.com/donnemartin/system-design-primer",
         "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-        "stars": 380168,
+        "stars": 380293,
         "pushed": "2026-09-15"
       },
       {
         "name": "jwasham/coding-interview-university",
         "url": "https://github.com/jwasham/coding-interview-university",
         "desc": "A complete computer science study plan to become a software engineer.",
-        "stars": 365695,
+        "stars": 365725,
         "pushed": "2026-11-07"
       },
       {
         "name": "TheAlgorithms/Python",
         "url": "https://github.com/TheAlgorithms/Python",
         "desc": "All Algorithms implemented in Python",
-        "stars": 226777,
+        "stars": 226799,
         "pushed": "2026-12-08"
       },
       {
         "name": "trekhleb/javascript-algorithms",
         "url": "https://github.com/trekhleb/javascript-algorithms",
         "desc": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-        "stars": 196765,
+        "stars": 196767,
         "pushed": "2026-07-26"
       },
       {
         "name": "bregman-arie/devops-exercises",
         "url": "https://github.com/bregman-arie/devops-exercises",
         "desc": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
-        "stars": 87146,
+        "stars": 87159,
         "pushed": "2025-12-27"
       }
     ],
@@ -400,36 +400,36 @@
         "name": "sindresorhus/awesome",
         "url": "https://github.com/sindresorhus/awesome",
         "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-        "stars": 551560,
+        "stars": 552086,
         "pushed": "2026-09-02"
       },
       {
         "name": "awesome-selfhosted/awesome-selfhosted",
         "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
         "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
-        "stars": 345581,
-        "pushed": "2026-12-11"
+        "stars": 345864,
+        "pushed": "2026-12-13"
       },
       {
         "name": "vinta/awesome-python",
         "url": "https://github.com/vinta/awesome-python",
         "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-        "stars": 339645,
+        "stars": 339877,
         "pushed": "2026-12-10"
       },
       {
         "name": "ossu/computer-science",
         "url": "https://github.com/ossu/computer-science",
         "desc": "🎓 Path to a free self-taught education in Computer Science!",
-        "stars": 213007,
+        "stars": 213241,
         "pushed": "2026-12-09"
       },
       {
         "name": "avelino/awesome-go",
         "url": "https://github.com/avelino/awesome-go",
         "desc": "A curated list of awesome Go frameworks, libraries and software",
-        "stars": 199179,
-        "pushed": "2026-12-12"
+        "stars": 199373,
+        "pushed": "2026-12-13"
       }
     ]
   }
