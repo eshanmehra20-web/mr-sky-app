@@ -6,6 +6,7 @@
     "https://github.com/DietrichGebert/ponytail",
     "https://github.com/DominikScholz/walzer",
     "https://github.com/EbookFoundation/free-programming-books",
+    "https://github.com/Gradiated/grad",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
     "https://github.com/Mr6MJT/LearnForFREE",
@@ -33,7 +34,6 @@
     "https://github.com/genalyu/office-cursor",
     "https://github.com/google-deepmind/robotics-antigravity-plugin",
     "https://github.com/googleapis/googleapis",
-    "https://github.com/haziqahmedqasmi/PeakCut",
     "https://github.com/justjavac/free-programming-books-zh_CN",
     "https://github.com/jwasham/coding-interview-university",
     "https://github.com/marcelscruz/public-apis",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-14",
+      "title": "1 new projects",
+      "summary": "Gradiated/grad"
+    },
     {
       "date": "2026-12-13",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-24",
       "title": "1 new projects",
       "summary": "thesysdev/opendashboards"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "2 new projects",
-      "summary": "Rafiquzzaman420/Free-Programming-Books, WindGatorRise37/Gemini-Config-Checker-"
     }
   ]
 }

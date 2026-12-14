@@ -362,3 +362,14 @@
 {"timestamp": "2026-12-13T17:32:25.469123+00:00", "action": "CATEGORY_OK", "details": {"name": "✨ Awesome Lists", "count": 5}}
 {"timestamp": "2026-12-13T17:32:35.098403+00:00", "action": "OPENROUTER_OK", "details": {"model": "nvidia/nemotron-3.5-super-vl:free"}}
 {"timestamp": "2026-12-13T17:32:35.356389+00:00", "action": "OMNI_HUB_SYNC", "details": {"projects": 39, "rising": 20, "new": 1}}
+{"timestamp": "2026-12-14T19:03:55.277714+00:00", "action": "CATEGORY_OK", "details": {"name": "🔌 Free APIs", "count": 5}}
+{"timestamp": "2026-12-14T19:03:57.100305+00:00", "action": "CATEGORY_OK", "details": {"name": "🗺️ Roadmaps & Learning", "count": 5}}
+{"timestamp": "2026-12-14T19:03:58.808898+00:00", "action": "CATEGORY_OK", "details": {"name": "🏗️ System Design", "count": 5}}
+{"timestamp": "2026-12-14T19:04:00.550219+00:00", "action": "CATEGORY_OK", "details": {"name": "🤖 AI Agents", "count": 5}}
+{"timestamp": "2026-12-14T19:04:01.908128+00:00", "action": "CATEGORY_OK", "details": {"name": "📚 Free Books", "count": 4}}
+{"timestamp": "2026-12-14T19:04:03.598262+00:00", "action": "CATEGORY_OK", "details": {"name": "🔨 Build From Scratch", "count": 5}}
+{"timestamp": "2026-12-14T19:04:05.245130+00:00", "action": "CATEGORY_OK", "details": {"name": "🎯 Interview Prep", "count": 5}}
+{"timestamp": "2026-12-14T19:04:06.937312+00:00", "action": "CATEGORY_OK", "details": {"name": "✨ Awesome Lists", "count": 5}}
+{"timestamp": "2026-12-14T19:05:28.956156+00:00", "action": "OPENROUTER_OK", "details": {"model": "recursive/flint-v1.1:free"}}
+{"timestamp": "2026-12-14T19:05:30.301440+00:00", "action": "RELEASE_OK", "details": "digest-2026-12-14"}
+{"timestamp": "2026-12-14T19:05:30.301687+00:00", "action": "OMNI_HUB_SYNC", "details": {"projects": 39, "rising": 20, "new": 1}}
