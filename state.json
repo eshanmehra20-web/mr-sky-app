@@ -8,6 +8,7 @@
     "https://github.com/EbookFoundation/free-programming-books",
     "https://github.com/Gradiated/grad",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
+    "https://github.com/MassLab-SII/WorldAAKit",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
     "https://github.com/Mr6MJT/LearnForFREE",
     "https://github.com/NousResearch/hermes-agent",
@@ -22,7 +23,6 @@
     "https://github.com/aporiafox/AI-Xue",
     "https://github.com/avelino/awesome-go",
     "https://github.com/awesome-selfhosted/awesome-selfhosted",
-    "https://github.com/banbanzhige/zeqi",
     "https://github.com/binhnguyennus/awesome-scalability",
     "https://github.com/bregman-arie/devops-exercises",
     "https://github.com/codecrafters-io/build-your-own-x",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-15",
+      "title": "1 new projects",
+      "summary": "MassLab-SII/WorldAAKit"
+    },
     {
       "date": "2026-12-14",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-25",
       "title": "2 new projects",
       "summary": "KenKaiii/Roamies, TrooperFilter/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "1 new projects",
-      "summary": "thesysdev/opendashboards"
     }
   ]
 }
