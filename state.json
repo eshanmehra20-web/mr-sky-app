@@ -23,6 +23,7 @@
     "https://github.com/aporiafox/AI-Xue",
     "https://github.com/avelino/awesome-go",
     "https://github.com/awesome-selfhosted/awesome-selfhosted",
+    "https://github.com/banbanzhige/zeqi",
     "https://github.com/binhnguyennus/awesome-scalability",
     "https://github.com/bregman-arie/devops-exercises",
     "https://github.com/codecrafters-io/build-your-own-x",
@@ -32,7 +33,6 @@
     "https://github.com/erkamyaman/sleepytoken",
     "https://github.com/firecrawl/firecrawl",
     "https://github.com/genalyu/office-cursor",
-    "https://github.com/google-deepmind/robotics-antigravity-plugin",
     "https://github.com/googleapis/googleapis",
     "https://github.com/justjavac/free-programming-books-zh_CN",
     "https://github.com/jwasham/coding-interview-university",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-16",
+      "title": "1 new projects",
+      "summary": "banbanzhige/zeqi"
+    },
     {
       "date": "2026-12-15",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-26",
       "title": "3 new projects",
       "summary": "opensetlabs/openset-llm, VortexHostFeel/Gemini-Config-Checker-, VisionWormStudio/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "2 new projects",
-      "summary": "KenKaiii/Roamies, TrooperFilter/Gemini-Config-Checker-"
     }
   ]
 }
