@@ -8,6 +8,7 @@
     "https://github.com/EbookFoundation/free-programming-books",
     "https://github.com/Gradiated/grad",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
+    "https://github.com/MANMAY01-bug/local-llm-chat-ui",
     "https://github.com/MassLab-SII/WorldAAKit",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
     "https://github.com/Mr6MJT/LearnForFREE",
@@ -17,6 +18,7 @@
     "https://github.com/Snailclimb/JavaGuide",
     "https://github.com/Taocrypt/MicMask",
     "https://github.com/TheAlgorithms/Python",
+    "https://github.com/TkgJamuKeliling/opencode-hop",
     "https://github.com/XiaomingX/build-your-own-xxx",
     "https://github.com/affaan-m/ECC",
     "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning",
@@ -28,6 +30,7 @@
     "https://github.com/bregman-arie/devops-exercises",
     "https://github.com/codecrafters-io/build-your-own-x",
     "https://github.com/d3xvn/pawn",
+    "https://github.com/datadrivenconstruction/OpenConstructionDesign",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/donnemartin/system-design-primer",
     "https://github.com/erkamyaman/sleepytoken",
@@ -42,18 +45,15 @@
     "https://github.com/nilbuild/developer-roadmap",
     "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
     "https://github.com/ossu/computer-science",
-    "https://github.com/phil-haderer/pxc",
     "https://github.com/pihedy/laravel-cobol",
     "https://github.com/piomin/ai-software-factory",
     "https://github.com/public-api-lists/public-api-lists",
     "https://github.com/public-apis/public-apis",
     "https://github.com/s4kibs4mi/java-developer-roadmap",
-    "https://github.com/sao-coding/locus",
     "https://github.com/sherwinvishesh/Intelligent-Model-Router",
     "https://github.com/sindresorhus/awesome",
     "https://github.com/skydoves/android-developer-roadmap",
     "https://github.com/stochasticai/xTuring",
-    "https://github.com/sunsky007007-tech/sky-memo",
     "https://github.com/trekhleb/javascript-algorithms",
     "https://github.com/tt-a1i/archify",
     "https://github.com/vinta/awesome-python",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-17",
+      "title": "3 new projects",
+      "summary": "TkgJamuKeliling/opencode-hop, datadrivenconstruction/OpenConstructionDesign, MANMAY01-bug/local-llm-chat-ui"
+    },
     {
       "date": "2026-12-16",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-27",
       "title": "2 new projects",
       "summary": "weldbladesmithwharf/Gemini-Config-Checker-, WestLocksmithSpout/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "3 new projects",
-      "summary": "opensetlabs/openset-llm, VortexHostFeel/Gemini-Config-Checker-, VisionWormStudio/Gemini-Config-Checker-"
     }
   ]
 }
