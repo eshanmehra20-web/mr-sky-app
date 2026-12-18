@@ -1,6 +1,7 @@
 {
   "urls": [
     "https://github.com/7wdn/7paws",
+    "https://github.com/ArtificialAnalysis/Tokedex",
     "https://github.com/CyC2018/CS-Notes",
     "https://github.com/DicSeek/gemlatch",
     "https://github.com/DietrichGebert/ponytail",
@@ -8,7 +9,6 @@
     "https://github.com/EbookFoundation/free-programming-books",
     "https://github.com/Gradiated/grad",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
-    "https://github.com/MANMAY01-bug/local-llm-chat-ui",
     "https://github.com/MassLab-SII/WorldAAKit",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
     "https://github.com/Mr6MJT/LearnForFREE",
@@ -46,7 +46,6 @@
     "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
     "https://github.com/ossu/computer-science",
     "https://github.com/pihedy/laravel-cobol",
-    "https://github.com/piomin/ai-software-factory",
     "https://github.com/public-api-lists/public-api-lists",
     "https://github.com/public-apis/public-apis",
     "https://github.com/s4kibs4mi/java-developer-roadmap",
@@ -58,9 +57,15 @@
     "https://github.com/tt-a1i/archify",
     "https://github.com/vinta/awesome-python",
     "https://github.com/wzc520pyfm/open-intelligent-ui",
+    "https://github.com/xuliang2024/lowb",
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-18",
+      "title": "2 new projects",
+      "summary": "xuliang2024/lowb, ArtificialAnalysis/Tokedex"
+    },
     {
       "date": "2026-12-17",
       "title": "3 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-28",
       "title": "1 new projects",
       "summary": "TurtleReside/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "2 new projects",
-      "summary": "weldbladesmithwharf/Gemini-Config-Checker-, WestLocksmithSpout/Gemini-Config-Checker-"
     }
   ]
 }
