@@ -1,74 +1,74 @@
 # Omni-Hub
 
-> OpenConstructionDesign is an open-source CAD-BIM editor enabling collaborative modeling with AI. It supports desktop, browser, CLI, and MCP interfaces with IFC import/export.
+> This repository shares books collected during a cyber security career. It covers topics such as pentesting, programming, networking, crypto, reverse engineering, and web hacking. Use it as a starting point for free learning resources.
 
 ## Resources
 
 ### 📈 Rising this month
-- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote): Next-gen AI workspace: writing drawing planning real Office editing open-source collaborative
-- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends your leftover AI tokens while you sleep turning ideas into projects
-- [Gradiated/grad](https://github.com/Gradiated/grad): Open-source post-training stack for developers. Train evaluate and ship task-specific models
-- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Free high-school AI/LLM math textbook with interactive labs English and Chinese versions
-- [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router): Free open-source router scores prompts locally routes to cheapest capable model saves 76%
-- [DominikScholz/walzer](https://github.com/DominikScholz/walzer): Write songs in JavaScript live editor play via Rust/WASM engine AI-first MIT-licensed
-- [Taocrypt/MicMask](https://github.com/Taocrypt/MicMask): Real-time on-device AI voice changer for Android: no root low latency open-source
-- [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui): Generative UI without component catalog: model builds pages on UI SDK and DESIGN.md
-- [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender): Free AI for Blender edits selected regions: retexture restyle sculpt swap no API key
-- [genalyu/office-cursor](https://github.com/genalyu/office-cursor): Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept
-- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch): Turn Gemini Web into local coding agent for Claude Cursor zero plugins Rust binary
-- [xuliang2024/lowb](https://github.com/xuliang2024/lowb): AI subscription price comparison: aggregates 1400+ vendors tracks ChatGPT Claude Gemini Grok Cursor prices
+- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote): There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+- [Gradiated/grad](https://github.com/Gradiated/grad): Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
+- [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router): Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest m
+- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun
+- [DominikScholz/walzer](https://github.com/DominikScholz/walzer): The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A
+- [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui): Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
+- [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender): Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. 
+- [xuliang2024/lowb](https://github.com/xuliang2024/lowb): AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 
+- [genalyu/office-cursor](https://github.com/genalyu/office-cursor): Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.
+- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch): Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP
 - [d3xvn/pawn](https://github.com/d3xvn/pawn): A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark
-- [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit): Unified evaluation toolkit for world models: visual understanding video generation robotic control
-- [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source LLM gateway/router for Claude Code Codex custom agents self-hosted with observability
-- [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol): The COBOL framework for ambitious mainframe applications. AI-first 1959-ready. Ship confidently. Understand optionally
-- [7wdn/7paws](https://github.com/7wdn/7paws): Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。
+- [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit): WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo
+- [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self
 - [banbanzhige/zeqi](https://github.com/banbanzhige/zeqi): 择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈
-- [TkgJamuKeliling/opencode-hop](https://github.com/TkgJamuKeliling/opencode-hop): Unofficial opencode build with free account rotation no key needed
-- [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign): Open-source CAD-BIM editor where you and AI build same model with 144 tools
+- [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol): The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.
+- [7wdn/7paws](https://github.com/7wdn/7paws): Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。
+- [Horace-Maxwell/factpack](https://github.com/Horace-Maxwell/factpack): 📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hos
+- [Michaelzhao9/cms-harness](https://github.com/Michaelzhao9/cms-harness): A whole app environment in one Rust binary, built to be run by AI: say what you need, it builds the pages, back end and data as drafts, and 
+- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui): Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install,
 ### 🔌 Free APIs
 - [public-apis/public-apis](https://github.com/public-apis/public-apis): A collective list of free APIs
-- [n0shake/Public-APIs](https://github.com/n0shake/Public-APIs): A public list of APIs from round the web
-- [public-api-lists/public-api-lists](https://github.com/public-api-lists/public-api-lists): A curated list of free public APIs searchable community-maintained with free JSON API
+- [n0shake/Public-APIs](https://github.com/n0shake/Public-APIs): 📚 A public list of APIs from round the web.
+- [public-api-lists/public-api-lists](https://github.com/public-api-lists/public-api-lists): A curated list of free public APIs — searchable, community-maintained, with a free JSON API.
 - [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis): A collaborative list of public APIs for developers
-- [googleapis/googleapis](https://github.com/googleapis/googleapis): Public interface definitions of Google APIs
+- [googleapis/googleapis](https://github.com/googleapis/googleapis): Public interface definitions of Google APIs.
 ### 🗺️ Roadmaps & Learning
-- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps guides and educational content to help developers grow careers
+- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 - [MoienTajik/AspNetCore-Developer-Roadmap](https://github.com/MoienTajik/AspNetCore-Developer-Roadmap): Roadmap to becoming an ASP.NET Core developer in 2026
-- [OffcierCia/DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map): DeFi Developer roadmap curated handbook with best DApps tools resources references
-- [skydoves/android-developer-roadmap](https://github.com/skydoves/android-developer-roadmap): The Android Developer Roadmap offers comprehensive learning paths to understand Android ecosystems
+- [OffcierCia/DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map): DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and referenc
+- [skydoves/android-developer-roadmap](https://github.com/skydoves/android-developer-roadmap):  🗺 The Android Developer Roadmap offers comprehensive learning paths to help you understand Android ecosystems.
 - [s4kibs4mi/java-developer-roadmap](https://github.com/s4kibs4mi/java-developer-roadmap): Roadmap to becoming a Java developer in 2027
 ### 🏗️ System Design
-- [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes): 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计
+- [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes): :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计
 - [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide): Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发
 - [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook): Curated coding interview preparation materials for busy software engineers
-- [tt-a1i/archify](https://github.com/tt-a1i/archify): Turn ideas into interactive diagrams: 10 types Architecture Diagnosis Story video PR walkthroughs
-- [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability): The Patterns of Scalable Reliable and Performant Large-Scale Systems
+- [tt-a1i/archify](https://github.com/tt-a1i/archify): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P
+- [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability): The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
 ### 🤖 AI Agents
-- [affaan-m/ECC](https://github.com/affaan-m/ECC): Agent harness optimization: skills instincts memory security research-first development for Claude Codex Opencode Cursor
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin
+- [affaan-m/ECC](https://github.com/affaan-m/ECC): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent): The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl: knowledge infrastructure for smarter agents connecting to web and Alexandria library
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail): Makes AI agents think like lazy senior devs: best code is unwritten
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 ### 📚 Free Books
-- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books): Freely available programming books
-- [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN): 免费的计算机编程类中文书籍，欢迎投稿
-- [Rafiquzzaman420/Free-Programming-Books](https://github.com/Rafiquzzaman420/Free-Programming-Books): Free programming books collection
-- [Mr6MJT/LearnForFREE](https://github.com/Mr6MJT/LearnForFREE): Free books for cybersecurity: pentesting programming networking crypto reverse engineering web hacking
+- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books): :books: Freely available programming books
+- [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN): :books: 免费的计算机编程类中文书籍，欢迎投稿
+- [Rafiquzzaman420/Free-Programming-Books](https://github.com/Rafiquzzaman420/Free-Programming-Books): 
+- [Mr6MJT/LearnForFREE](https://github.com/Mr6MJT/LearnForFREE): Free books for cyber security learning: pentesting, programming, networking, crypto, reverse engineering, web hacking.
 ### 🔨 Build From Scratch
-- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating your favorite technologies from scratch
-- [stochasticai/xTuring](https://github.com/stochasticai/xTuring): Build personalize control your own LLMs: easy open-source fine-tuning from data pre-processing
-- [LuwuDynamics/xgoduck_hardware](https://github.com/LuwuDynamics/xgoduck_hardware): Build own 3D-printable robot duck with Arduino servos mechanical models PCB BOM assembly guide
-- [amitshekhariitbhu/build-your-own-x-machine-learning](https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning): Master ML by building from scratch: linear regression to deep learning to LLMs
-- [XiaomingX/build-your-own-xxx](https://github.com/XiaomingX/build-your-own-xxx): Learn programming by building web servers databases interpreters from scratch with hands-on projects
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating your favorite technologies from scratch.
+- [stochasticai/xTuring](https://github.com/stochasticai/xTuring): Build, personalize and control your own LLMs. From data pre-processing to fine-tuning, xTuring provides an easy way to personalize open-sour
+- [LuwuDynamics/xgoduck_hardware](https://github.com/LuwuDynamics/xgoduck_hardware): Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck.
+- [amitshekhariitbhu/build-your-own-x-machine-learning](https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning): Build your own X - Master machine learning by building everything from scratch. It aims to cover everything from linear regression to deep l
+- [XiaomingX/build-your-own-xxx](https://github.com/XiaomingX/build-your-own-xxx): Learn programming by building popular technologies from scratch. This repository guides you through creating systems like web servers, datab
 ### 🎯 Interview Prep
-- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn large-scale system design prep for interviews includes Anki flashcards
-- [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university): A complete computer science study plan to become a software engineer
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
+- [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university): A complete computer science study plan to become a software engineer.
 - [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python): All Algorithms implemented in Python
-- [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms): Algorithms and data structures implemented in JavaScript with explanations and links to further readings
-- [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises): DevOps exercises covering Linux Jenkins AWS SRE Prometheus Docker Kubernetes Terraform and more
+- [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms): 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
+- [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises): Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, 
 ### ✨ Awesome Lists
-- [sindresorhus/awesome](https://github.com/sindresorhus/awesome): Awesome lists on many topics; pull requests temporarily disabled
-- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): List of free self-hosted network services and web applications
-- [vinta/awesome-python](https://github.com/vinta/awesome-python): Definitive Python tool list: answers 'which tool for X?'
-- [ossu/computer-science](https://github.com/ossu/computer-science): Path to a free self-taught education in Computer Science
-- [avelino/awesome-go](https://github.com/avelino/awesome-go): A curated list of awesome Go frameworks libraries and software
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with t
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): A list of Free Software network services and web applications which can be hosted on your own servers
+- [vinta/awesome-python](https://github.com/vinta/awesome-python): The definitive list that answers "I want to do X in Python, which tool should I use?"
+- [ossu/computer-science](https://github.com/ossu/computer-science): 🎓 Path to a free self-taught education in Computer Science!
+- [avelino/awesome-go](https://github.com/avelino/awesome-go): A curated list of awesome Go frameworks, libraries and software

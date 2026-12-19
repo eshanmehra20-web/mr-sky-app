@@ -8,17 +8,18 @@
     "https://github.com/DominikScholz/walzer",
     "https://github.com/EbookFoundation/free-programming-books",
     "https://github.com/Gradiated/grad",
+    "https://github.com/Horace-Maxwell/factpack",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
+    "https://github.com/MANMAY01-bug/local-llm-chat-ui",
     "https://github.com/MassLab-SII/WorldAAKit",
+    "https://github.com/Michaelzhao9/cms-harness",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
     "https://github.com/Mr6MJT/LearnForFREE",
     "https://github.com/NousResearch/hermes-agent",
     "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
     "https://github.com/Rafiquzzaman420/Free-Programming-Books",
     "https://github.com/Snailclimb/JavaGuide",
-    "https://github.com/Taocrypt/MicMask",
     "https://github.com/TheAlgorithms/Python",
-    "https://github.com/TkgJamuKeliling/opencode-hop",
     "https://github.com/XiaomingX/build-your-own-xxx",
     "https://github.com/affaan-m/ECC",
     "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning",
@@ -30,7 +31,6 @@
     "https://github.com/bregman-arie/devops-exercises",
     "https://github.com/codecrafters-io/build-your-own-x",
     "https://github.com/d3xvn/pawn",
-    "https://github.com/datadrivenconstruction/OpenConstructionDesign",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/donnemartin/system-design-primer",
     "https://github.com/erkamyaman/sleepytoken",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-19",
+      "title": "3 new projects",
+      "summary": "Horace-Maxwell/factpack, Michaelzhao9/cms-harness, MANMAY01-bug/local-llm-chat-ui"
+    },
     {
       "date": "2026-12-18",
       "title": "2 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-11-29",
       "title": "3 new projects",
       "summary": "PastiiJay/klbf-lab, WindowStaffGate11/Gemini-Config-Checker-, WerewolfEmuHub/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "1 new projects",
-      "summary": "TurtleReside/Gemini-Config-Checker-"
     }
   ]
 }
