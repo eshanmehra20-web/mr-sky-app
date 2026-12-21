@@ -1,6 +1,6 @@
 # Omni-Hub
 
-> Codecrafters-io/build-your-own-x teaches programming by having you rebuild popular technologies from the ground up. It covers everything from simple tools to complex systems, giving hands‑on experience.
+> This repository aggregates useful lists and guides for developers. It spans APIs, career roadmaps, interview prep, and more.
 
 ## Resources
 
@@ -9,22 +9,22 @@
 - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [Gradiated/grad](https://github.com/Gradiated/grad): Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router): Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest m
-- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun
 - [DominikScholz/walzer](https://github.com/DominikScholz/walzer): The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A
+- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun
 - [xuliang2024/lowb](https://github.com/xuliang2024/lowb): AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 
 - [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui): Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
 - [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender): Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. 
-- [genalyu/office-cursor](https://github.com/genalyu/office-cursor): Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.
+- [getcheap-dev/get-cheap-ai](https://github.com/getcheap-dev/get-cheap-ai): AI中转站推荐｜API中转站测评排行榜
 - [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch): Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary \| 省80%-90%主力额度
 - [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit): WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo
 - [d3xvn/pawn](https://github.com/d3xvn/pawn): A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark
+- [vunokfertoas/ai-stocks](https://github.com/vunokfertoas/ai-stocks): ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation
 - [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self
+- [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio): All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.
 - [banbanzhige/zeqi](https://github.com/banbanzhige/zeqi): 择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈
-- [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol): The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.
 - [7wdn/7paws](https://github.com/7wdn/7paws): Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。
-- [Horace-Maxwell/factpack](https://github.com/Horace-Maxwell/factpack): 📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hos
+- [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol): The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.
 - [Michaelzhao9/cms-harness](https://github.com/Michaelzhao9/cms-harness): A whole app environment in one Rust binary, built to be run by AI: say what you need, it builds the pages, back end and data as drafts, and 
-- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui): Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install,
 ### 🔌 Free APIs
 - [public-apis/public-apis](https://github.com/public-apis/public-apis): A collective list of free APIs
 - [n0shake/Public-APIs](https://github.com/n0shake/Public-APIs): 📚 A public list of APIs from round the web.
@@ -67,7 +67,7 @@
 - [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms): 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
 - [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises): Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, 
 ### ✨ Awesome Lists
-- [sindresorhus/awesome](https://github.com/sindresorhus/awesome): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with t
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome): Awesome lists about interesting topics.
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): A list of Free Software network services and web applications which can be hosted on your own servers
 - [vinta/awesome-python](https://github.com/vinta/awesome-python): The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [ossu/computer-science](https://github.com/ossu/computer-science): 🎓 Path to a free self-taught education in Computer Science!
