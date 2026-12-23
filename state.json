@@ -9,7 +9,6 @@
     "https://github.com/Gradiated/grad",
     "https://github.com/Horace-Maxwell/factpack",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
-    "https://github.com/MANMAY01-bug/local-llm-chat-ui",
     "https://github.com/MassLab-SII/WorldAAKit",
     "https://github.com/Michaelzhao9/cms-harness",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
@@ -21,6 +20,7 @@
     "https://github.com/Snailclimb/JavaGuide",
     "https://github.com/TheAlgorithms/Python",
     "https://github.com/XiaomingX/build-your-own-xxx",
+    "https://github.com/aels/redcat",
     "https://github.com/affaan-m/ECC",
     "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning",
     "https://github.com/aporiafox/AI-Xue",
@@ -61,6 +61,11 @@
     "https://github.com/yangshun/tech-interview-handbook"
   ],
   "feed": [
+    {
+      "date": "2026-12-23",
+      "title": "1 new projects",
+      "summary": "aels/redcat"
+    },
     {
       "date": "2026-12-22",
       "title": "4 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-04",
       "title": "3 new projects",
       "summary": "wzc520pyfm/open-intelligent-ui, weldbladesmithwharf/Gemini-Config-Checker-, VisionWormStudio/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "4 new projects",
-      "summary": "blanka-alt/-ai-thesis-writing-platform, wisemeadowlarkspike/Gemini-Config-Checker-, Watchlespeed/Gemini-Config-Checker-, WindGatorRise37/Gemini-Config-Checker-"
     }
   ]
 }
