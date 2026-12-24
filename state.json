@@ -10,7 +10,6 @@
     "https://github.com/Horace-Maxwell/factpack",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
     "https://github.com/MassLab-SII/WorldAAKit",
-    "https://github.com/Michaelzhao9/cms-harness",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
     "https://github.com/Mr6MJT/LearnForFREE",
     "https://github.com/NousResearch/hermes-agent",
@@ -58,9 +57,15 @@
     "https://github.com/tt-a1i/archify",
     "https://github.com/vinta/awesome-python",
     "https://github.com/xuliang2024/lowb",
-    "https://github.com/yangshun/tech-interview-handbook"
+    "https://github.com/yangshun/tech-interview-handbook",
+    "https://github.com/zeeekh35k/deepseek-pojia"
   ],
   "feed": [
+    {
+      "date": "2026-12-24",
+      "title": "1 new projects",
+      "summary": "zeeekh35k/deepseek-pojia"
+    },
     {
       "date": "2026-12-23",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-05",
       "title": "2 new projects",
       "summary": "genalyu/office-cursor, phil-haderer/pxc"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "3 new projects",
-      "summary": "wzc520pyfm/open-intelligent-ui, weldbladesmithwharf/Gemini-Config-Checker-, VisionWormStudio/Gemini-Config-Checker-"
     }
   ]
 }
