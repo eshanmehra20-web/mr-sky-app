@@ -7,14 +7,12 @@
     "https://github.com/DominikScholz/walzer",
     "https://github.com/EbookFoundation/free-programming-books",
     "https://github.com/Gradiated/grad",
-    "https://github.com/Horace-Maxwell/factpack",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
     "https://github.com/MassLab-SII/WorldAAKit",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
     "https://github.com/Mr6MJT/LearnForFREE",
     "https://github.com/NousResearch/hermes-agent",
     "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
-    "https://github.com/OskarGroth/ZeroKit",
     "https://github.com/Rafiquzzaman420/Free-Programming-Books",
     "https://github.com/Snailclimb/JavaGuide",
     "https://github.com/TheAlgorithms/Python",
@@ -25,8 +23,10 @@
     "https://github.com/aporiafox/AI-Xue",
     "https://github.com/avelino/awesome-go",
     "https://github.com/awesome-selfhosted/awesome-selfhosted",
-    "https://github.com/banbanzhige/zeqi",
+    "https://github.com/bharinosha/espectre",
+    "https://github.com/bharinosha/gnm",
     "https://github.com/binhnguyennus/awesome-scalability",
+    "https://github.com/binkljinokef/strix",
     "https://github.com/bregman-arie/devops-exercises",
     "https://github.com/codecrafters-io/build-your-own-x",
     "https://github.com/d3xvn/pawn",
@@ -34,9 +34,9 @@
     "https://github.com/donnemartin/system-design-primer",
     "https://github.com/erkamyaman/sleepytoken",
     "https://github.com/firecrawl/firecrawl",
-    "https://github.com/ftooling/fcode",
     "https://github.com/gmidave/ai-motion-studio",
     "https://github.com/googleapis/googleapis",
+    "https://github.com/joranemla/reverse-api-engineer",
     "https://github.com/justjavac/free-programming-books-zh_CN",
     "https://github.com/jwasham/coding-interview-university",
     "https://github.com/marcelscruz/public-apis",
@@ -45,11 +45,9 @@
     "https://github.com/nilbuild/developer-roadmap",
     "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
     "https://github.com/ossu/computer-science",
-    "https://github.com/pihedy/laravel-cobol",
     "https://github.com/public-api-lists/public-api-lists",
     "https://github.com/public-apis/public-apis",
     "https://github.com/s4kibs4mi/java-developer-roadmap",
-    "https://github.com/sherwinvishesh/Intelligent-Model-Router",
     "https://github.com/sindresorhus/awesome",
     "https://github.com/skydoves/android-developer-roadmap",
     "https://github.com/stochasticai/xTuring",
@@ -58,9 +56,16 @@
     "https://github.com/vinta/awesome-python",
     "https://github.com/xuliang2024/lowb",
     "https://github.com/yangshun/tech-interview-handbook",
-    "https://github.com/zeeekh35k/deepseek-pojia"
+    "https://github.com/yyexee/nautilus-trader",
+    "https://github.com/zeeekh35k/deepseek-pojia",
+    "https://github.com/zeeekh35k/firecrawl"
   ],
   "feed": [
+    {
+      "date": "2026-12-25",
+      "title": "6 new projects",
+      "summary": "bharinosha/espectre, joranemla/reverse-api-engineer, bharinosha/gnm, binkljinokef/strix, zeeekh35k/firecrawl, yyexee/nautilus-trader"
+    },
     {
       "date": "2026-12-24",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-06",
       "title": "1 new projects",
       "summary": "haziqahmedqasmi/PeakCut"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "2 new projects",
-      "summary": "genalyu/office-cursor, phil-haderer/pxc"
     }
   ]
 }
