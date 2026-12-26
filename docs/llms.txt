@@ -1,31 +1,30 @@
 # Omni-Hub
 
-> nilbuild/developer-roadmap offers interactive, up‑to‑date career roadmaps for developers.
-It helps you visualize skill progression and choose learning steps.
+> This repository provides a complete, structured computer science study plan tailored for software engineers preparing for technical interviews. It organizes core topics, practice resources, and career guidance into a logical progression.
 
 ## Resources
 
 ### 📈 Rising this month
 - [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote): There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real 
 - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-- [Gradiated/grad](https://github.com/Gradiated/grad): Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [xuliang2024/lowb](https://github.com/xuliang2024/lowb): AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 
 - [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun
 - [DominikScholz/walzer](https://github.com/DominikScholz/walzer): The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A
-- [bharinosha/espectre](https://github.com/bharinosha/espectre): espectre — adapted from a trending project
 - [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit): WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo
+- [bharinosha/espectre](https://github.com/bharinosha/espectre): espectre — adapted from a trending project
 - [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender): Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. 
 - [joranemla/reverse-api-engineer](https://github.com/joranemla/reverse-api-engineer): reverse-api-engineer — adapted from a trending project
-- [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio): All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.
 - [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia): deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
-- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch): Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary \| 省80%-90%主力额度
+- [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio): All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.
 - [bharinosha/gnm](https://github.com/bharinosha/gnm): gnm — adapted from a trending project
 - [binkljinokef/strix](https://github.com/binkljinokef/strix): strix — adapted from a trending project
+- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch): Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary \| 省80%-90%主力额度
 - [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl): firecrawl — adapted from a trending project
 - [yyexee/nautilus-trader](https://github.com/yyexee/nautilus-trader): nautilus-trader — adapted from a trending project
 - [d3xvn/pawn](https://github.com/d3xvn/pawn): A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark
 - [aels/redcat](https://github.com/aels/redcat): Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For autho
-- [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self
+- [zeeekh35k/moli](https://github.com/zeeekh35k/moli): moli — adapted from a trending project
+- [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia): DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。
 ### 🔌 Free APIs
 - [public-apis/public-apis](https://github.com/public-apis/public-apis): A collective list of free APIs
 - [n0shake/Public-APIs](https://github.com/n0shake/Public-APIs): 📚 A public list of APIs from round the web.
@@ -33,7 +32,7 @@ It helps you visualize skill progression and choose learning steps.
 - [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis): A collaborative list of public APIs for developers
 - [googleapis/googleapis](https://github.com/googleapis/googleapis): Public interface definitions of Google APIs.
 ### 🗺️ Roadmaps & Learning
-- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps with curated learning paths for developer career growth.
+- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 - [MoienTajik/AspNetCore-Developer-Roadmap](https://github.com/MoienTajik/AspNetCore-Developer-Roadmap): Roadmap to becoming an ASP.NET Core developer in 2026
 - [OffcierCia/DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map): DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and referenc
 - [skydoves/android-developer-roadmap](https://github.com/skydoves/android-developer-roadmap):  🗺 The Android Developer Roadmap offers comprehensive learning paths to help you understand Android ecosystems.

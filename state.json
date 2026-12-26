@@ -1,12 +1,10 @@
 {
   "urls": [
-    "https://github.com/ArtificialAnalysis/Tokedex",
     "https://github.com/CyC2018/CS-Notes",
     "https://github.com/DicSeek/gemlatch",
     "https://github.com/DietrichGebert/ponytail",
     "https://github.com/DominikScholz/walzer",
     "https://github.com/EbookFoundation/free-programming-books",
-    "https://github.com/Gradiated/grad",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
     "https://github.com/MassLab-SII/WorldAAKit",
     "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
@@ -23,6 +21,7 @@
     "https://github.com/aporiafox/AI-Xue",
     "https://github.com/avelino/awesome-go",
     "https://github.com/awesome-selfhosted/awesome-selfhosted",
+    "https://github.com/bharinosha/deepseek-harness-pojia",
     "https://github.com/bharinosha/espectre",
     "https://github.com/bharinosha/gnm",
     "https://github.com/binhnguyennus/awesome-scalability",
@@ -58,9 +57,15 @@
     "https://github.com/yangshun/tech-interview-handbook",
     "https://github.com/yyexee/nautilus-trader",
     "https://github.com/zeeekh35k/deepseek-pojia",
-    "https://github.com/zeeekh35k/firecrawl"
+    "https://github.com/zeeekh35k/firecrawl",
+    "https://github.com/zeeekh35k/moli"
   ],
   "feed": [
+    {
+      "date": "2026-12-26",
+      "title": "2 new projects",
+      "summary": "zeeekh35k/moli, bharinosha/deepseek-harness-pojia"
+    },
     {
       "date": "2026-12-25",
       "title": "6 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-07",
       "title": "2 new projects",
       "summary": "WestLocksmithSpout/Gemini-Config-Checker-, VisionWormStudio/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "1 new projects",
-      "summary": "haziqahmedqasmi/PeakCut"
     }
   ]
 }
