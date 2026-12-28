@@ -17,7 +17,6 @@
     "https://github.com/Snailclimb/JavaGuide",
     "https://github.com/TheAlgorithms/Python",
     "https://github.com/XiaomingX/build-your-own-xxx",
-    "https://github.com/aels/redcat",
     "https://github.com/affaan-m/ECC",
     "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning",
     "https://github.com/aporiafox/AI-Xue",
@@ -28,13 +27,14 @@
     "https://github.com/binhnguyennus/awesome-scalability",
     "https://github.com/binkljinokef/strix",
     "https://github.com/codecrafters-io/build-your-own-x",
-    "https://github.com/d3xvn/pawn",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/donnemartin/system-design-primer",
     "https://github.com/erkamyaman/sleepytoken",
     "https://github.com/firecrawl/firecrawl",
     "https://github.com/gmidave/ai-motion-studio",
     "https://github.com/googleapis/googleapis",
+    "https://github.com/hawerjamon/gpt-pojia",
+    "https://github.com/joranemla/dsh-pojia",
     "https://github.com/joranemla/reverse-api-engineer",
     "https://github.com/justjavac/free-programming-books-zh_CN",
     "https://github.com/jwasham/coding-interview-university",
@@ -44,6 +44,7 @@
     "https://github.com/nilbuild/developer-roadmap",
     "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
     "https://github.com/ossu/computer-science",
+    "https://github.com/oy-ai/konyok",
     "https://github.com/public-api-lists/public-api-lists",
     "https://github.com/public-apis/public-apis",
     "https://github.com/s4kibs4mi/java-developer-roadmap",
@@ -57,10 +58,14 @@
     "https://github.com/yangshun/tech-interview-handbook",
     "https://github.com/yyexee/nautilus-trader",
     "https://github.com/zeeekh35k/deepseek-pojia",
-    "https://github.com/zeeekh35k/firecrawl",
-    "https://github.com/zeeekh35k/moli"
+    "https://github.com/zeeekh35k/firecrawl"
   ],
   "feed": [
+    {
+      "date": "2026-12-28",
+      "title": "3 new projects",
+      "summary": "hawerjamon/gpt-pojia, oy-ai/konyok, joranemla/dsh-pojia"
+    },
     {
       "date": "2026-12-27",
       "title": "2 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-09",
       "title": "2 new projects",
       "summary": "DominikScholz/walzer, erkamyaman/sleepytoken"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "9 new projects",
-      "summary": "aporiafox/AI-Xue, onuncapca1973/patchmind-free-api-for-blender, mrnote-ai/MRNote, d3xvn/pawn, piomin/ai-software-factory, Taocrypt/MicMask, sao-coding/locus, lhz56/bento"
     }
   ]
 }
