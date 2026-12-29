@@ -3,7 +3,6 @@
     "https://github.com/ByteByteGoHq/system-design-101",
     "https://github.com/CyC2018/CS-Notes",
     "https://github.com/DicSeek/gemlatch",
-    "https://github.com/DietrichGebert/ponytail",
     "https://github.com/DominikScholz/walzer",
     "https://github.com/EbookFoundation/free-programming-books",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
@@ -50,6 +49,7 @@
     "https://github.com/s4kibs4mi/java-developer-roadmap",
     "https://github.com/sindresorhus/awesome",
     "https://github.com/skydoves/android-developer-roadmap",
+    "https://github.com/stablyai/orca",
     "https://github.com/stochasticai/xTuring",
     "https://github.com/trekhleb/javascript-algorithms",
     "https://github.com/tt-a1i/archify",
@@ -61,6 +61,11 @@
     "https://github.com/zeeekh35k/firecrawl"
   ],
   "feed": [
+    {
+      "date": "2026-12-29",
+      "title": "1 new projects",
+      "summary": "stablyai/orca"
+    },
     {
       "date": "2026-12-28",
       "title": "3 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-10",
       "title": "1 new projects",
       "summary": "TypeTyrantScheme/Gemini-Config-Checker-"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "2 new projects",
-      "summary": "DominikScholz/walzer, erkamyaman/sleepytoken"
     }
   ]
 }
