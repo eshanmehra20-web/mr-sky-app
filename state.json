@@ -2,7 +2,6 @@
   "urls": [
     "https://github.com/ByteByteGoHq/system-design-101",
     "https://github.com/CyC2018/CS-Notes",
-    "https://github.com/DicSeek/gemlatch",
     "https://github.com/DominikScholz/walzer",
     "https://github.com/EbookFoundation/free-programming-books",
     "https://github.com/LuwuDynamics/xgoduck_hardware",
@@ -32,6 +31,7 @@
     "https://github.com/firecrawl/firecrawl",
     "https://github.com/gmidave/ai-motion-studio",
     "https://github.com/googleapis/googleapis",
+    "https://github.com/hawerjamon/claude-prompts",
     "https://github.com/hawerjamon/gpt-pojia",
     "https://github.com/joranemla/dsh-pojia",
     "https://github.com/joranemla/reverse-api-engineer",
@@ -61,6 +61,11 @@
     "https://github.com/zeeekh35k/firecrawl"
   ],
   "feed": [
+    {
+      "date": "2026-12-30",
+      "title": "1 new projects",
+      "summary": "hawerjamon/claude-prompts"
+    },
     {
       "date": "2026-12-29",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-11",
       "title": "3 new projects",
       "summary": "DicSeek/gemlatch, sunsky007007-tech/sky-memo, 7wdn/7paws"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "1 new projects",
-      "summary": "TypeTyrantScheme/Gemini-Config-Checker-"
     }
   ]
 }

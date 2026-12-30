@@ -1,75 +1,74 @@
 # Omni-Hub
 
-> affaan-m/ECC is an agent harness performance optimization system.
-It emphasizes skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor, and beyond.
+> DeepSeek Harness provides a plugin-based framework for building and extending AI agent capabilities. Its modular design lets developers compose skills, tools, and workflows as reusable plugins.
 
 ## Resources
 
 ### 📈 Rising this month
-- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote): MRNote is a next-gen AI workspace for writing, drawing, planning, and document editing.
-- [PycKamil/skyfall](https://github.com/PycKamil/skyfall): A local-first macOS computer-use agent powered by Gemma and Apple Core AI.
-- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends leftover AI tokens while you sleep, turning note ideas into projects.
-- [xuliang2024/lowb](https://github.com/xuliang2024/lowb): AI subscription & API relay price comparison tracker.
-- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Foundations of AI: free-to-read high-school AI and LLM math textbook.
-- [DominikScholz/walzer](https://github.com/DominikScholz/walzer): The three.js of audio: write songs in JavaScript and play them in any app.
-- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia): deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
-- [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit): WorldAA's unified evaluation toolkit for world models: visual understanding, video generation, and robotic control.
-- [oy-ai/konyok](https://github.com/oy-ai/konyok): Local LLM inference engine in Rust for Macs with Apple silicon.
-- [bharinosha/espectre](https://github.com/bharinosha/espectre): espectre — adapted from a trending project
-- [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender): Free AI for Blender that edits regions, faces, or objects without an API key.
-- [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio): All-in-one AI motion graphics and 3D studio toolkit for coding agents.
-- [joranemla/reverse-api-engineer](https://github.com/joranemla/reverse-api-engineer): reverse api engineer — reverse-api-engineer — adapted from a trending project
-- [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia): GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
-- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch): Save main-agent quota with Gemini Web: 0 tokens waiting, up to 8 parallel workers.
-- [binkljinokef/strix](https://github.com/binkljinokef/strix): strix — adapted from a trending project
-- [bharinosha/gnm](https://github.com/bharinosha/gnm): gnm — adapted from a trending project
-- [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl): firecrawl — adapted from a trending project
-- [yyexee/nautilus-trader](https://github.com/yyexee/nautilus-trader): nautilus trader — nautilus-trader — adapted from a trending project
-- [joranemla/dsh-pojia](https://github.com/joranemla/dsh-pojia): DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。
+- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote): Next-gen AI workspace combining writing, drawing, planning, document editing.
+- [PycKamil/skyfall](https://github.com/PycKamil/skyfall): Local-first macOS computer-use agent powered by Gemma and Apple Core AI.
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spend leftover AI tokens while sleeping, turning notes into projects.
+- [xuliang2024/lowb](https://github.com/xuliang2024/lowb): AI subscription and API relay price comparison tracker with 1400+ sources.
+- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue): Free high-school AI and LLM math textbook with interactive labs.
+- [DominikScholz/walzer](https://github.com/DominikScholz/walzer): Write songs in JavaScript, play with Rust/WASM engine, AI-first, MIT-licensed.
+- [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit): Unified evaluation toolkit for world models across visual, video, robotic domains.
+- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia): DeepSeek jailbreak prompts, presets, rules with multi-round anchoring.
+- [oy-ai/konyok](https://github.com/oy-ai/konyok): Local LLM inference engine in Rust for Apple silicon, OpenAI-compatible.
+- [bharinosha/espectre](https://github.com/bharinosha/espectre): espectre — adapted from a trending project.
+- [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender): Free AI for Blender editing selected regions without API key.
+- [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio): All-in-one AI motion graphics and 3D studio toolkit with 38 open-source tools.
+- [joranemla/reverse-api-engineer](https://github.com/joranemla/reverse-api-engineer): reverse api engineer — adapted from a trending project.
+- [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia): GPT jailbreak prompt packages with testing, deployment, rollback, v4.2.0.
+- [binkljinokef/strix](https://github.com/binkljinokef/strix): strix — adapted from a trending project.
+- [bharinosha/gnm](https://github.com/bharinosha/gnm): gnm — adapted from a trending project.
+- [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl): firecrawl — adapted from a trending project.
+- [yyexee/nautilus-trader](https://github.com/yyexee/nautilus-trader): nautilus trader — adapted from a trending project.
+- [joranemla/dsh-pojia](https://github.com/joranemla/dsh-pojia): DSH jailbreak prompt management with multi-mode adaptation, diagnostics, rollback.
+- [hawerjamon/claude-prompts](https://github.com/hawerjamon/claude-prompts): Claude prompt recipes with hand-drawn style for Claude Code skills.
 ### 🔌 Free APIs
-- [public-apis/public-apis](https://github.com/public-apis/public-apis): A collective list of free APIs
-- [n0shake/Public-APIs](https://github.com/n0shake/Public-APIs): A public list of APIs from round the web.
-- [public-api-lists/public-api-lists](https://github.com/public-api-lists/public-api-lists): A curated list of free public APIs, searchable, community-maintained, with a free JSON API.
-- [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis): A collaborative list of public APIs for developers
+- [public-apis/public-apis](https://github.com/public-apis/public-apis): Collective list of free APIs for developers.
+- [n0shake/Public-APIs](https://github.com/n0shake/Public-APIs): Public list of APIs from around the web.
+- [public-api-lists/public-api-lists](https://github.com/public-api-lists/public-api-lists): Curated searchable list of free public APIs with JSON API.
+- [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis): Collaborative list of public APIs for developers.
 - [googleapis/googleapis](https://github.com/googleapis/googleapis): Public interface definitions of Google APIs.
 ### 🗺️ Roadmaps & Learning
-- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and educational content to help developers grow careers.
-- [MoienTajik/AspNetCore-Developer-Roadmap](https://github.com/MoienTajik/AspNetCore-Developer-Roadmap): Roadmap to becoming an ASP.NET Core developer in 2026
-- [OffcierCia/DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map): DeFi Developer roadmap: curated handbook with tools for DApps development, resources and references.
-- [skydoves/android-developer-roadmap](https://github.com/skydoves/android-developer-roadmap): The Android Developer Roadmap offers comprehensive learning paths to understand Android ecosystems.
-- [s4kibs4mi/java-developer-roadmap](https://github.com/s4kibs4mi/java-developer-roadmap): Roadmap to becoming a Java developer in 2027
+- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps and guides for developer career growth.
+- [MoienTajik/AspNetCore-Developer-Roadmap](https://github.com/MoienTajik/AspNetCore-Developer-Roadmap): Roadmap to becoming an ASP.NET Core developer in 2026.
+- [OffcierCia/DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map): DeFi developer handbook with tools, resources, and references.
+- [skydoves/android-developer-roadmap](https://github.com/skydoves/android-developer-roadmap): Comprehensive Android learning paths for ecosystem understanding.
+- [s4kibs4mi/java-developer-roadmap](https://github.com/s4kibs4mi/java-developer-roadmap): Roadmap to becoming a Java developer in 2027.
 ### 🏗️ System Design
-- [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes): :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计
-- [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide): 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。
-- [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook): Curated coding interview preparation materials for busy software engineers
-- [tt-a1i/archify](https://github.com/tt-a1i/archify): Turn ideas, plans, or codebases into interactive diagrams and one-page answers.
-- [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101): Explain complex systems using visuals and simple terms for system design interviews.
+- [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes): Technical interview basics, LeetCode, OS, networks, system design.
+- [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide): Java interview to full-stack development covering Java, Go, Python, AI.
+- [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook): Curated coding interview preparation for software engineers.
+- [tt-a1i/archify](https://github.com/tt-a1i/archify): Turn ideas into interactive diagrams with architecture diagnosis and PR walkthroughs.
+- [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101): Explain complex systems visually for system design interview prep.
 ### 🤖 AI Agents
-- [affaan-m/ECC](https://github.com/affaan-m/ECC): The agent harness performance optimization system with skills, instincts, memory, security, and research-first development.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC): Agent harness optimization system with skills, memory, security for coding agents.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent): The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is knowledge infrastructure to make agents smarter, connecting them to the web.
-- [stablyai/orca](https://github.com/stablyai/orca): Orca lets you run a fleet of bots with your own subscription.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent): The agent that grows with you.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Knowledge infrastructure connecting agents to web and Alexandria library.
+- [stablyai/orca](https://github.com/stablyai/orca): Run fleet of bots with own subscription on desktop, mobile, remote.
 ### 📚 Free Books
-- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books): :books: Freely available programming books
-- [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN): :books: 免费的计算机编程类中文书籍，欢迎投稿
-- [Rafiquzzaman420/Free-Programming-Books](https://github.com/Rafiquzzaman420/Free-Programming-Books): 
-- [Mr6MJT/LearnForFREE](https://github.com/Mr6MJT/LearnForFREE): Books for pentesting, programming, networking, crypto, reverse engineering, and web hacking.
+- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books): Freely available programming books collection.
+- [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN): Free Chinese programming books, contributions welcome.
+- [Rafiquzzaman420/Free-Programming-Books](https://github.com/Rafiquzzaman420/Free-Programming-Books): Free programming books repository.
+- [Mr6MJT/LearnForFREE](https://github.com/Mr6MJT/LearnForFREE): Books for pentesting, programming, networking, crypto, reverse engineering, web hacking.
 ### 🔨 Build From Scratch
-- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating your favorite technologies from scratch.
-- [stochasticai/xTuring](https://github.com/stochasticai/xTuring): Build, personalize and control your own LLMs with data pre-processing and fine-tuning.
-- [LuwuDynamics/xgoduck_hardware](https://github.com/LuwuDynamics/xgoduck_hardware): Build your own robot duck: a 3D-printable biped powered by Arduino UNO Q servos.
-- [amitshekhariitbhu/build-your-own-x-machine-learning](https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning): Build your own X: master machine learning by building everything from scratch.
-- [XiaomingX/build-your-own-xxx](https://github.com/XiaomingX/build-your-own-xxx): Learn programming by building popular technologies from scratch, such as web servers and databases.
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating favorite technologies from scratch.
+- [stochasticai/xTuring](https://github.com/stochasticai/xTuring): Build, personalize, control LLMs from data preprocessing to fine-tuning.
+- [LuwuDynamics/xgoduck_hardware](https://github.com/LuwuDynamics/xgoduck_hardware): Build your own 3D-printable robot duck with Arduino and servos.
+- [amitshekhariitbhu/build-your-own-x-machine-learning](https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning): Master ML by building from linear regression to LLMs from scratch.
+- [XiaomingX/build-your-own-xxx](https://github.com/XiaomingX/build-your-own-xxx): Learn programming by building web servers, databases, interpreters from scratch.
 ### 🎯 Interview Prep
-- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems and prep for system design interviews.
-- [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university): A complete computer science study plan to become a software engineer.
-- [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python): All Algorithms implemented in Python
-- [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms): Algorithms and data structures implemented in JavaScript with explanations and further readings.
-- [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability): The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Design large-scale systems, prep for interviews with Anki flashcards.
+- [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university): Complete CS study plan to become a software engineer.
+- [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python): All algorithms implemented in Python.
+- [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms): Algorithms and data structures in JavaScript with explanations.
+- [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability): Patterns of scalable, reliable, performant large-scale systems.
 ### ✨ Awesome Lists
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome): Awesome lists about all kinds of interesting topics.
-- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): A list of Free Software network services and web applications for self-hosting.
-- [vinta/awesome-python](https://github.com/vinta/awesome-python): The definitive list answering which Python tool to use for X.
-- [ossu/computer-science](https://github.com/ossu/computer-science): Path to a free self-taught education in Computer Science.
-- [avelino/awesome-go](https://github.com/avelino/awesome-go): A curated list of awesome Go frameworks, libraries and software
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): Free software network services and web applications for self-hosting.
+- [vinta/awesome-python](https://github.com/vinta/awesome-python): Definitive list of Python tools for any task.
+- [ossu/computer-science](https://github.com/ossu/computer-science): Path to free self-taught education in Computer Science.
+- [avelino/awesome-go](https://github.com/avelino/awesome-go): Curated list of awesome Go frameworks, libraries, software.
