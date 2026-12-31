@@ -31,12 +31,12 @@
     "https://github.com/firecrawl/firecrawl",
     "https://github.com/gmidave/ai-motion-studio",
     "https://github.com/googleapis/googleapis",
-    "https://github.com/hawerjamon/claude-prompts",
     "https://github.com/hawerjamon/gpt-pojia",
     "https://github.com/joranemla/dsh-pojia",
     "https://github.com/joranemla/reverse-api-engineer",
     "https://github.com/justjavac/free-programming-books-zh_CN",
     "https://github.com/jwasham/coding-interview-university",
+    "https://github.com/kyegomez/Open-Neon",
     "https://github.com/marcelscruz/public-apis",
     "https://github.com/mrnote-ai/MRNote",
     "https://github.com/n0shake/Public-APIs",
@@ -61,6 +61,11 @@
     "https://github.com/zeeekh35k/firecrawl"
   ],
   "feed": [
+    {
+      "date": "2026-12-31",
+      "title": "1 new projects",
+      "summary": "kyegomez/Open-Neon"
+    },
     {
       "date": "2026-12-30",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-12",
       "title": "1 new projects",
       "summary": "sherwinvishesh/Intelligent-Model-Router"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "3 new projects",
-      "summary": "DicSeek/gemlatch, sunsky007007-tech/sky-memo, 7wdn/7paws"
     }
   ]
 }
