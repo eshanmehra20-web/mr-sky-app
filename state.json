@@ -10,6 +10,7 @@
     "https://github.com/Mr6MJT/LearnForFREE",
     "https://github.com/NousResearch/hermes-agent",
     "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
+    "https://github.com/OskarGroth/ZeroKit",
     "https://github.com/PycKamil/skyfall",
     "https://github.com/Rafiquzzaman420/Free-Programming-Books",
     "https://github.com/Snailclimb/JavaGuide",
@@ -32,13 +33,11 @@
     "https://github.com/gmidave/ai-motion-studio",
     "https://github.com/googleapis/googleapis",
     "https://github.com/hawerjamon/gpt-pojia",
-    "https://github.com/joranemla/dsh-pojia",
     "https://github.com/joranemla/reverse-api-engineer",
     "https://github.com/justjavac/free-programming-books-zh_CN",
     "https://github.com/jwasham/coding-interview-university",
     "https://github.com/kyegomez/Open-Neon",
     "https://github.com/marcelscruz/public-apis",
-    "https://github.com/mrnote-ai/MRNote",
     "https://github.com/n0shake/Public-APIs",
     "https://github.com/nilbuild/developer-roadmap",
     "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
@@ -56,11 +55,17 @@
     "https://github.com/vinta/awesome-python",
     "https://github.com/xuliang2024/lowb",
     "https://github.com/yangshun/tech-interview-handbook",
-    "https://github.com/yyexee/nautilus-trader",
+    "https://github.com/yyexee/zidonghua-shentou",
+    "https://github.com/zeeekh35k/ai-jailbreak",
     "https://github.com/zeeekh35k/deepseek-pojia",
     "https://github.com/zeeekh35k/firecrawl"
   ],
   "feed": [
+    {
+      "date": "2027-01-01",
+      "title": "3 new projects",
+      "summary": "yyexee/zidonghua-shentou, OskarGroth/ZeroKit, zeeekh35k/ai-jailbreak"
+    },
     {
       "date": "2026-12-31",
       "title": "1 new projects",
@@ -155,11 +160,6 @@
       "date": "2026-12-13",
       "title": "1 new projects",
       "summary": "banbanzhige/zeqi"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "1 new projects",
-      "summary": "sherwinvishesh/Intelligent-Model-Router"
     }
   ]
 }
