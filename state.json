@@ -62,6 +62,11 @@
   ],
   "feed": [
     {
+      "date": "2027-01-02",
+      "title": "Pick: public-apis/public-apis",
+      "summary": "It provides a reliable, up-to-date directory of free APIs ideal for prototyping and learning."
+    },
+    {
       "date": "2027-01-01",
       "title": "3 new projects",
       "summary": "yyexee/zidonghua-shentou, OskarGroth/ZeroKit, zeeekh35k/ai-jailbreak"
@@ -155,11 +160,6 @@
       "date": "2026-12-14",
       "title": "1 new projects",
       "summary": "Gradiated/grad"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "1 new projects",
-      "summary": "banbanzhige/zeqi"
     }
   ]
 }
